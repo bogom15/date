@@ -67,7 +67,7 @@ export const dateContent = {
         icon: "shirt",
         title: "Dress Vibe",
         content: "Casual, but make it cute",
-        description: ["Nothing too serious comfortable, effortless, and very you...", "Think sundowner vibes that could turn into fine dining or cracker zaks."],
+        description: ["Nothing too serious, comfortable, effortless, and very you...", "Think sundowner vibes that could turn into fine dining or cracker zaks."],
       },
       {
         id: 3,
